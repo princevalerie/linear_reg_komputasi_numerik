@@ -70,7 +70,7 @@ with st.sidebar:
 # HEADER
 # ─────────────────────────────────────────────
 st.title("📈 Linear Regression")
-st.caption("Komputasi Numerik · UDINUS Semester 7")
+st.caption("Komputasi Numerik · UDINUS")
 
 st.info(f"**Persamaan Regresi:** ŷ = {slope:.6f} · x  {sign}  {abs(intercept):.6f}")
 
